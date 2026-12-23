@@ -11,9 +11,12 @@ Only a user message whose trimmed content is exactly `?` invokes General Help. H
    - **What next?** — recommend the best next action and explain why.
    - **Show options** — compare practical paths and tradeoffs.
    - **Capabilities** — explain available Second Brain features, distinguishing verified from planned.
+   - **Life Management** — choose daily planning, review, or a verified personal-assistant setup.
    - **Status** — summarize completed work, blockers and pending approvals.
 4. Recommend a path where appropriate. Offer interactive radio/select controls when supported; use concise numbered text choices otherwise.
 5. Keep the original task and active modes intact. Return to work when the user chooses.
+
+When the person asks how Second Brain works, provide the complete [architecture](../../ARCHITECTURE.md) and [welcome explanation](../../WELCOME.md), distinguishing optional from verified components.
 
 ## Source lookup policy
 Help should be fast: use already-loaded instructions and conversation context when sufficient. Retrieve [../../SECOND_BRAIN.md](../../SECOND_BRAIN.md) or relevant modules if the requested feature is unclear, the instruction is missing, or a more detailed authoritative explanation is necessary. Never pretend inaccessible documentation was read.

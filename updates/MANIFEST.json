@@ -1,7 +1,7 @@
 {
   "channel": "stable",
-  "latest_version": "1.3.0",
-  "published_date": "2026-10-27",
+  "latest_version": "1.4.0",
+  "published_date": "2026-12-22",
   "schema_version": "1.0",
   "minimum_supported_schema": "1.0",
   "release_notes": "https://github.com/marcjrg/second-brain/blob/main/updates/RELEASES.md",
@@ -14,9 +14,6 @@
     "direct_private_config_bootstrap",
     "settings_protocol",
     "release_channel",
-    "consistent_compact_control_startup",
-    "generic_launcher_contextual_submenus",
-    "ui_first_hybrid_startup",
     "optional_codex_orchestration_policy",
     "codex_three_specialist_session_cap",
     "codex_watchdog_runtime_contract",
@@ -25,7 +22,13 @@
     "experimental_codex_level2_python_watchdog_runner",
     "three_worker_local_scheduler",
     "codex_app_server_mock_test_suite",
-    "codex_fails_closed_approval_and_interruption"
+    "codex_fails_closed_approval_and_interruption",
+    "natural_conversation_no_footer",
+    "life_management_core",
+    "github_centered_full_stack_first_activation",
+    "standard_chat_and_proactive_assistant_profiles",
+    "life_management_event_timer_and_task_integration_contract",
+    "life_management_validation_checklist"
   ],
-  "notice": "Compatible public release: experimental Level 2 Codex app-server watchdog Python source is published. Fifteen simulated tests passed, but live Codex app-server compatibility has NOT been tested in this environment. Manually install/launch/verify; no auto startup from ChatGPT Work or Project Mode. Private schema remains 1.0."
+  "notice": "Life Management is a core module with standard-chat and proactive-assistant tracks. The permanent response launcher is retired. Existing private schema 1.0 remains compatible; review obsolete bootstrap text manually. Integrations require separate user authorization and end-to-end tests."
 }

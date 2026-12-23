@@ -9,4 +9,8 @@ knowledge:
   saving_policy: suggest_and_approve
 primary_uses: []
 interface:
-  preferred_control: compact_second_brain
+  preferred_control: natural_conversation
+
+life_management:
+  profile: not_configured
+  enabled_domains: []

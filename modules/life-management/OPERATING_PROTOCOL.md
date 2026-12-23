@@ -1,0 +1,44 @@
+# Life Management operating protocol
+
+## Core loop
+
+Observe actual authorized state → reconcile goals, deadlines, calendar and current activity → propose a realistic next action → obtain commitment where required → set appropriate task/status controls and approved check-in → verify progress → adapt or close → record durable outcomes. A wake is a chance to evaluate, not an instruction to notify or act.
+
+Use a private canonical workspace for objectives, project registry, preferences, commitments and records. Separate durable goals, candidate actions, agreed commitments, temporary control rows and actual outcomes. Record evidence/source and timestamp. Keep live execution state in an authorized private ledger with unique IDs, status and revision checks; do not treat mutable display rows as the archive.
+
+## Prioritization and projects
+
+Use actual availability and the user's priorities: confirmed deadlines/obligations, goals and capacity, not urgency invented by the assistant. Suggest a small achievable block and parallel unattended work only where useful. Support cross-domain planning and explicit tradeoffs. For each active project track owner, goal, current milestone, next action, dependencies, blocker, review time and last verified progress. Delegate between contexts only with verified communication/authorization; leave the project owner in control, avoid duplicate writes or commitments. A project status review is different from deciding or doing the project. Project Mode handles execution and optional Codex integration handles verified development.
+
+## Daily and review cadence
+
+Offer rather than impose these illustrative choices, all in the user's timezone:
+- Daily plan before the usual start (e.g. 7 a.m.), silent unless user requests a briefing. At start confirm actual availability.
+- Active focus block: agreed 15–45 minute interval or revised ETA; more frequent checks only for user-requested live accountability.
+- Break: agree or reasonably propose an end, preserve real rest. Offer optional normal/high notification at break end; respect extension, stop and schedule changes.
+- Projects: check on milestone due dates or daily/weekly if active; avoid constant notifications for blocked or inactive projects.
+- Weekly review: agenda based on goals, events, recent progress and blockers. Plan next week, resolve stale items, adjust recurrence and discuss alerts/technical misses. Optional monthly/quarterly/yearly review and goal calibration.
+- End-of-day: record actual progress, preserve unfinished obligations and replan; do not infer completion or reconstruct missed habits.
+
+Quiet time, family obligations, illness, work and other constraints override ordinary schedules. Pause or stop immediately on request, while preserving records and real obligations. Manual profile can conduct the identical review when user returns; only promise a reminder if verified.
+
+## Task panel
+
+Recommend a dedicated Google Tasks list, optionally displayed using its phone home-screen widget. Use this as a **dynamic status interface**, not a huge backlog. User configures preferred maximum visible rows (e.g. six to eight) and character length. Example:
+```
+Ready? Pick an action below
+I'm starting the kitchen
+I'm starting laundry
+I'm starting my study block
+I need a break
+I'm done for today
+```
+On actual start replace unused choices with current step done, still working, stuck/switch, break, end; distinguish start from completed work. Keep notes short and meaning explicit; a top FYI row acknowledges message only. Include only relevant machine or substep states. A checkbox can report progress, begin a task, answer a question or report completion, according to explicit semantics. Archive checked rows and remove obsolete rows after verified persistence; never mark an unused alternative as done. Confirm evidence only at the agreed level (self-report, objective record, or optional photo when appropriate). Don't demand intrusive proof or equate unanswered prompts with failure.
+
+## Notifications and accountability
+
+Opt-in policy: choose none, gentle, balanced or intensive bounded check-ins; channel, sound/priority, timing, response window, maximum frequency/episode, quiet windows, and pause/stop. Update and verify the live task question and options *before* attention alerts; if status already adequate, don't notify. Use ordinary reminder first, followed by a bounded check if genuinely needed. High-priority attention only for explicitly agreed circumstances (e.g. unanswered important status, optional scheduled break-end exception), not punishment. Check receipt and actual response; stop on adequate status, pause, extension, end or changed availability. A missed/failed technical wake never establishes personal nonresponse. No alerts during an agreed break unless explicitly requested. No automatic third-party escalation; separately obtain specific authorization of action, content, recipients and consent.
+
+## State and safety
+
+Keep timestamps and IDs for created/started/reported/verified/paused/completed/expired/cancelled/superseded. Validate source, authorization, freshness, prerequisite and identity at every wake. Detect concurrent updates and duplicate deliveries; re-read before mutation. Preserve separate private journal content and restrict health/financial information to explicitly approved access; never publish personal records. No payments, purchases, external communications, changes to account access or project execution solely from a timer. Never represent a planned or missing capability as working. If integration fails, preserve data, stop affected actions, use authorized manual fallback, and report real blockers. Restart after interruption from today's availability, not yesterday's stale buttons.

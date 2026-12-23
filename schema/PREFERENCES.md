@@ -8,9 +8,11 @@ Required keys and allowed values:
 - `communication.default_mode`: `collaborative_instructor`, `concise`, `skeptical`
 - `proactivity.level`: `quiet`, `balanced`, `proactive`
 - `knowledge.saving_policy`: `suggest_and_approve` or `manual_only`
-- `primary_uses`: unique subset of `projects`, `learning`, `knowledge`, `productivity`
-- `interface.preferred_control`: `compact_second_brain`
+- `primary_uses`: unique subset of `projects`, `learning`, `knowledge`, `productivity`, `life_management`
+- `interface.preferred_control`: `natural_conversation` (new default); the legacy `compact_second_brain` value remains readable but no footer is generated.
 
-Defaults: always_on, collaborative_instructor, balanced, suggest_and_approve, empty primary_uses, compact_second_brain. These are defaults, not inferred user selections. Reject unknown enum values and unsupported schema major versions; preserve unknown fields on edits for forward compatibility and flag them for review. Never treat configuration as permission to save without explicit approval.
+Defaults: always_on, collaborative_instructor, balanced, suggest_and_approve, empty primary_uses, natural_conversation. These are defaults, not inferred user selections. Reject unknown enum values and unsupported schema major versions; preserve unknown fields on edits for forward compatibility and flag them for review. Never treat configuration as permission to save without explicit approval.
 
 Bootstrap and private configuration conflicts: report the discrepancy and offer a synchronized update; never silently overwrite either. Changing activation requires an updated bootstrap snippet for the user to apply. Platform instructions outrank repository content.
+
+Optional `life_management` settings are stored in the private workspace: selected profile (`standard_chat`, `proactive_assistant`, `not_configured`), enabled domains, timezone, review times, notification intensity, quiet periods and per-integration verification status. See [Life Management](../modules/life-management/README.md). Omission means not configured; no permission is inferred. Existing v1.0 records remain compatible; propose removal of old launcher instructions without automatically editing personal configuration.

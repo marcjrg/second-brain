@@ -1,8 +1,17 @@
 # Second Brain release channel
 
+## Current: 1.4.0 — Life Management as a core module (2026-12-22)
+
+- New first-activation welcome and complete stack explanation centered on public/private GitHub, with separate standard-chat and Dot bootstrap guidance.
+- Two tracks: regular conversational AI for planning and review; ChatGPT Dot or another verified proactive assistant for approved event-triggered workflows.
+- New public Life Management operating, setup and acceptance guides; calendar, task widget, Google Apps Script, Slack, notification and receipt patterns; customizable daily/project review timing and accountability.
+- Retired persistent Modes / Save / Actions launcher and UI-first lookup. Natural-language controls and !/? remain.
+- Private schema 1.0 remains compatible. Existing personal records and installed preferences are never overwritten; old launcher bootstrap wording should be removed by the owner during an approved update. No connectors or background services activated by this release; live setup must be validated per installation. This release documents architecture, not a turnkey installed Apps Script service.
+
+
 This is the **public, canonical update entry point**. Installations should link directly here and to [MANIFEST.json](MANIFEST.json). Check when a user requests "Second Brain updates", when running installation, or during an explicitly requested update check. Do not claim proactive notifications without a scheduled monitor or connected capability.
 
-## Current: 1.3.0 — Experimental executable Level 2 Codex watchdog (2026-10-27)
+## Previous: 1.3.0 — Experimental executable Level 2 Codex watchdog (2026-10-27)
 - Added [integrations/codex/runtime/](../integrations/codex/runtime/README.md): Python 3.11+ independent app-server supervisor, CLI, isolated worker scheduler, timeout interruption and atomic state ledger.
 - Added same-host project locking and a maximum of **three** specialist workers managed by this controller. Default Codex launch disables nested agents; other Codex processes and remote hosts remain outside its scope.
 - Implemented bounded failure response (two equivalent failures trigger cancellation), no-progress diagnostic checkpoints, approval denial, dependency-aware blocking, fail-closed restart policy and separately authorized acceptance verification.
