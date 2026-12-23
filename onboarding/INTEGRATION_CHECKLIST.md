@@ -2,6 +2,10 @@
 
 After the brief questionnaire and private foundation, show a single integration selection step before starting actual connections. Recommend a bundle based on the user's profile, but let them choose individually. Selection expresses the desire to set up a tool, not blanket permission for every action or data source. Verify each actual connector, service account, scope, and required approval separately.
 
+## Assistant-owned connection workflow
+
+After the person chooses tools and scope, automatically inspect existing connections, account identity and actual capabilities. Perform authorized setup, resource creation, configuration and verification directly when possible. Ask only for unavoidable sign-in, approval or device-only permission; give one precise step and resume rather than handing over a whole installation guide. Prefer authorized one-time background sync and stable, receipt-backed integration over asking a user to refresh or re-enter data for every action. Record what is connected, operational, pending or blocked; don't equate a successful connection with a completed write. Never request excessive scopes or bypass security.
+
 ## Recommended integrations
 
 | Tool | Why include it? | Recommendation for Extreme Accountability |
