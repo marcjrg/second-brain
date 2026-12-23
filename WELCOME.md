@@ -24,7 +24,7 @@ It goes beyond answering questions. It helps you solve problems, organize what y
 
 **You don't need a special AI assistant to start.** Ordinary ChatGPT or another conversational AI can help you plan, learn, organize knowledge and drive projects when you interact. A ChatGPT Dot or equivalent verified proactive assistant can take this further by responding to events and scheduling follow-ups in the background. Both use the same framework; optional capabilities are configured and tested separately.
 
-Start simple or build a more involved personal management system. It's designed to support your goals, not dictate them.
+**Less work for you.** Second Brain aims to handle the setup, connections, updates and routine follow-through it can perform with your permission, so you can focus on your goals. It asks you to make important decisions or complete unavoidable one-time approvals, not to repeatedly operate its backend. Start simple or build a more involved personal management system. It's designed to support your goals, not dictate them.
 
 **Would you like to install Second Brain?** We can connect GitHub and set up your private workspace, or you can explore how it works first.
 
