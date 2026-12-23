@@ -14,3 +14,7 @@ interface:
 life_management:
   profile: not_configured
   enabled_domains: []
+
+setup:
+  reminder_preference: not_asked
+  integrations: {}

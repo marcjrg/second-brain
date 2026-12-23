@@ -2,6 +2,8 @@
 
 This guide describes an integration pattern, not a preinstalled service or a promise of particular platform features. ChatGPT Dot is a recommended candidate where available; evaluate another assistant by actual behavior. A regular chat may use any individually supported connectors but defaults to manual review.
 
+Start with the [personalization questionnaire](../../onboarding/QUESTIONNAIRE.md) and [native setup reminder](../../onboarding/STAGED_SETUP.md) where supported. For sequential configuration with exact private bridge schemas, task operations, timer, receipt and notification worker behavior, see the [detailed Dot installation runbook](DOT_INSTALLATION.md).
+
 ## Choose components and verify scope
 
 | Component | Role | Recommended fallback |

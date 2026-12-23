@@ -1,6 +1,14 @@
 # Second Brain release channel
 
-## Current: 1.4.2 — Shareable onboarding invitation (2026-12-22)
+## Current: 1.4.3 — Guided staged onboarding and Dot setup (2026-12-22)
+
+- Short foundational and optional Life Management questionnaire, plus opt-in native installation reminder or weekly setup session immediately after personalization.
+- Progressive setup stages from private GitHub and native scheduling to Calendar, Tasks, private Sheets bridge, Apps Script workers/timer ledger, verified Slack wakes and optional Pushover; detailed schemas, operations, verification and fallbacks.
+- Explain current scheduler limits accurately for the actual account; no assumption of universal five-task limit or minute-level agent delivery, no quota workaround. No native or external task created by reading this guide.
+- Private schema 1.0 remains compatible; configuration and live code still require individual authorization and validation.
+
+
+## Previous: 1.4.2 — Shareable onboarding invitation (2026-12-22)
 
 - Copyable invitation opens the welcome, presents install/learn/not-now options, and checks actual GitHub connector access on installation consent.
 - Guide missing connection or manual fallbacks, verify private workspace identity, visibility and writes, resume cleanly without repeated connection requests.

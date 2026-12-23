@@ -17,7 +17,7 @@ Both tracks support the same goals, state model and review cadence. No need to r
 2. Agree on outcomes, actual deadlines, priorities, available time, routine vs. one-off commitments, and how the person wants assistance to feel. Ask about preferred communication, notifications, quiet time, breaks, check-in frequency and how to pause/stop.
 3. Choose review cadence (daily plan, weekly review, optional monthly/quarterly/yearly objectives) and project status cadence. Recommend one small trial rather than universal intensive monitoring.
 4. Verify private GitHub workspace, task/calendar access, scheduler/event delivery and notification access individually. With ordinary chat, present a manual plan and let the user decide whether they want reminders.
-5. For a proactive assistant, guide through [Dot setup](DOT_SETUP.md), then [acceptance tests](ACCEPTANCE.md). Do not enable background or outbound actions just because this guide was read.
+5. For a proactive assistant, offer a native setup reminder after the [questionnaire](../../onboarding/QUESTIONNAIRE.md), guide through [staged setup](../../onboarding/STAGED_SETUP.md) and the [detailed Dot installation](DOT_INSTALLATION.md), then [acceptance tests](ACCEPTANCE.md). Do not enable background or outbound actions just because this guide was read.
 6. Record approved choices and capability results privately. Show what is operational, what is manual and what is not yet verified. Schedule the first agreed review only after approval.
 
 ## Suggested workflows

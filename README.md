@@ -20,10 +20,13 @@ You will receive the welcome first and choose whether to install or just learn a
 | You return to the chat or use verified native reminders; no invisible agent is assumed. | Use verified events and timers to wake the assistant, evaluate current priorities and act within your chosen boundaries. |
 | Start with the tools you have; manual handoffs work. | Begin with a small pilot; add services only after end-to-end tests. |
 
+Start with the [personalization questionnaire](onboarding/QUESTIONNAIRE.md) and [staged installation](onboarding/STAGED_SETUP.md), add only the capabilities you want, and optionally schedule a reminder to finish setup using ChatGPT's native scheduler.
+
 **[Life Management](modules/life-management/README.md)** is a core part of Second Brain, not a software-development-only feature. It coordinates daily responsibilities, meetings, health, household upkeep, finances, learning, and personal or professional projects. You decide what is in scope, how often to check in and how much help is welcome.
 
 - [Operating protocol](modules/life-management/OPERATING_PROTOCOL.md): goals, planning, task states, accountability, project handoffs, recovery and review.
 - [Dot setup guide](modules/life-management/DOT_SETUP.md): Google Calendar, Google Tasks (including the phone widget), Google Apps Script, Slack, optional Pushover, receipts, and configuration options.
+- [Detailed Dot installation runbook](modules/life-management/DOT_INSTALLATION.md): sequentially configure and test the bridge, task mutations, event relay, timers, receipts and notification outbox.
 - [Validation checklist](modules/life-management/ACCEPTANCE.md): test capabilities before relying on them.
 
 ## Everyday use

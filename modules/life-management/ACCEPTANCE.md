@@ -22,3 +22,6 @@ Mark each PASS / FAIL / NOT TESTED with date, actual evidence and account/enviro
 18. User can revoke/pause the pilot, disable triggers and notifications, inspect records and continue manually. Verify done states and close all synthetic test artifacts.
 
 Activate only tested features with explicit standing permission; keep manual alternatives for unavailable connectors. Record timing as measured rather than promising instant delivery.
+
+19. Staged onboarding: verify chosen setup reminder created only after opt-in, no advanced services required, next date/time and stop condition visible. If unavailable, manual fallback remains useful. On setup completion, verify stop or explicit conversion, no duplicate recurring review.
+20. Verify the complete [runbook](DOT_INSTALLATION.md) only for chosen stages; distinguish conceptual/public documentation, generated code, manually configured setup, and live end-to-end results. Do not label private production source or exact deployment verified when not inspected.
