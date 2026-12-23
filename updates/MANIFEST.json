@@ -1,6 +1,6 @@
 {
   "channel": "stable",
-  "latest_version": "1.4.1",
+  "latest_version": "1.4.2",
   "published_date": "2026-12-22",
   "schema_version": "1.0",
   "minimum_supported_schema": "1.0",
@@ -29,7 +29,8 @@
     "standard_chat_and_proactive_assistant_profiles",
     "life_management_event_timer_and_task_integration_contract",
     "life_management_validation_checklist",
-    "project_mode_life_management_coordination"
+    "project_mode_life_management_coordination",
+    "shareable_onboarding_invitation_and_connector_recovery"
   ],
-  "notice": "Outcome-led first welcome and integrated Project Mode/Life Management coordination contract. Standard chat and verified proactive profiles remain compatible with private schema 1.0; no auto-deployment."
+  "notice": "Shareable invitation starts with welcome and explicit installation opt-in. Detect GitHub connection, reconnect or guide setup as needed, verify private workspace. Existing private schema 1.0 and records remain compatible."
 }

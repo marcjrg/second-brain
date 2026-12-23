@@ -1,6 +1,13 @@
 # Second Brain release channel
 
-## Current: 1.4.1 — Outcome-led onboarding and project coordination (2026-12-22)
+## Current: 1.4.2 — Shareable onboarding invitation (2026-12-22)
+
+- Copyable invitation opens the welcome, presents install/learn/not-now options, and checks actual GitHub connector access on installation consent.
+- Guide missing connection or manual fallbacks, verify private workspace identity, visibility and writes, resume cleanly without repeated connection requests.
+- Outcome-led welcome retained with a friendly opening. No private migration or automatic services enabled.
+
+
+## Previous: 1.4.1 — Outcome-led onboarding and project coordination (2026-12-22)
 
 - First welcome emphasizes solving problems, managing projects, staying on track, and choosing quiet assistance or active follow-through; full stack remains explained.
 - Project Mode and Life Management share a coordination loop: project registry, approved milestones/focus blocks, verified results, blockers, reviews, and recovery. No automatic execution or worker launch from a review.

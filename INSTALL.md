@@ -1,10 +1,10 @@
 # Install Second Brain
 
-This file is the authoritative, self-contained installation and onboarding procedure for an AI assistant. The **entire public installation prompt** is:
+This file is the authoritative, self-contained installation and onboarding procedure for an AI assistant. The **shareable introduction and optional installation prompt** is:
 
-> Install Second Brain for me using https://github.com/marcjrg/second-brain/blob/main/INSTALL.md
+> Introduce me to Second Brain using https://github.com/marcjrg/second-brain/blob/main/INSTALL.md. Read the public welcome and explain how it works, then ask whether I want to install it. If I choose to install, check whether GitHub is connected, help me connect it if necessary, and set up my own private workspace using the authorized tools. If a connection or action is unavailable, guide me through the missing step. Do not install or change anything until I agree.
 
-Do not require users to paste any other technical instructions.
+Do not require users to paste any other technical instructions. The old "Install Second Brain for me using ..." prompt still works, but show the welcome and obtain affirmative opt-in before setup.
 
 ## Installation principles
 - Automate safe, authorized steps; ask for intervention only when a necessary capability or approval is missing. Explain unfamiliar actions in plain language and provide direct destination links.
@@ -16,11 +16,17 @@ Do not require users to paste any other technical instructions.
 
 ## Guided installation sequence
 
-### 1. Welcome and capability detection
-Immediately present the [first-use explanation and full stack](WELCOME.md), then follow [onboarding/PROTOCOL.md](onboarding/PROTOCOL.md). Ask whether to proceed, and offer the five optional personalization questions (or accept defaults) before any private configuration write. Briefly explain Second Brain and why it needs a private workspace. Determine whether the assistant can access GitHub and create/read/write repositories, and whether it is a standard conversational chat or a verified proactive assistant with scheduled/event-triggered wakes, connectors and outbound notifications. Offer [Life Management setup](modules/life-management/README.md) in both tracks, and never assume a Dot has a particular connector. Do not infer capabilities from the existence of these instructions. Explain only user actions that are actually required.
+### 1. Welcome, opt-in and capability detection
+
+1. Read the public [WELCOME.md](WELCOME.md) immediately, through authorized GitHub retrieval if available or ordinary public web/browser retrieval if it is not. Public read access does not require a connected GitHub account. If no public retrieval is possible, explain the accessible high-level idea (GitHub-centered private workspace, AI, project/life management and optional integrations), indicate that the exact welcome cannot be loaded, and give the direct welcome URL. Do not claim it was read.
+2. Present the welcome before setup, then ask whether the person wants to **Install Second Brain**, **Learn more**, or **Not now**. Use supported choices where available, ordinary text otherwise. A pasted invitation never authorizes installation, a repository write, account connection, or settings change. If they only want to learn, explain without mutations. If they decline, stop.
+3. After affirmative installation consent, immediately check actual GitHub connector availability, authenticated identity and harmless read capability. Distinguish public browsing from authorized private GitHub access. If already connected, do not request reconnection unnecessarily. Determine separately which operations are supported: create repository, read/write contents, visibility and owner checks.
+4. If the connector is not installed/connected or an authentication read fails, first explain the specific blocker, then use the available plugin/app discovery and connection UI to offer the actual GitHub integration and consent flow (if available). Otherwise direct the user to the [ChatGPT plugin directory](https://chatgpt.com/plugins) or their assistant's current integrations settings, find GitHub, connect their own account and review the requested permissions; select a scope that permits their intended private workspace. Exact menus depend on platform and client. Do not ask for passwords, tokens, or excessive account permissions in chat. GitHub account creation/sign-in and consent occur through the provider/user when required. Wait for the user to finish and retry a harmless authenticated read; do not claim access merely because they clicked connect.
+5. If no connector or repository creation/write capability exists, offer the verified manual fallback in Step 2 or the capability fallback below. Do not block access to the explanatory material or standard-chat planning; clearly mark repository-dependent persistence unverified.
+6. Once the necessary capability is verified, follow [onboarding/PROTOCOL.md](onboarding/PROTOCOL.md), offer the five optional personalization questions (or defaults), and detect regular chat vs. a verified proactive assistant. Proceed to private workspace setup after summarizing its scope and obtaining authorization. Ask for additional approvals only where necessary; automate reversible authorized steps and verify results.
 
 ### 2. Create or locate the private workspace
-Find the user's authenticated GitHub owner and check for an existing `second-brain-personal` repository. If creation is supported, request approval and create it with **Private** visibility. If creation is unavailable, provide the direct GitHub link:
+Use the verified GitHub connection to find the user's authenticated owner and check for an existing `second-brain-personal` repository. If creation is supported, present the intended owner/name/Private visibility and obtain the repository-creation approval as required. Then create it with **Private** visibility; do not ask the user to manually create it if an authorized creation action is supported. If creation is unavailable, give the user the direct GitHub link, then resume automatic population once the user returns and verifies the repository:
 https://github.com/new?name=second-brain-personal&description=My%20private%20Second%20Brain%20workspace
 
 Instruct the user to select their own account as owner, select **Private**, create the repository, and return to the chat. The URL does **not** guarantee privacy or owner selection. Verify ownership and privacy after creation; do not write personal data until confirmed. If the name is unavailable, support an alternate name and use its actual verified URL.

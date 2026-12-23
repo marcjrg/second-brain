@@ -52,4 +52,4 @@ Use a short, reviewable bootstrap, never the full framework pasted into every in
 
 ## First activation explanation (show once)
 
-On installation/invocation or first explicit activation, present the short explanation in [WELCOME.md](WELCOME.md) immediately before any configuration. In later ordinary chats, do not repeat it or burden unrelated answers. When asked "How does Second Brain work?", provide the same stack explanation, adapting to what is actually installed and clearly distinguishing configured from optional.
+On installation/invocation or first explicit activation, present the short explanation in [WELCOME.md](WELCOME.md) immediately before any configuration, then offer install, learn more or not now. If installing, check authenticated GitHub connector capability and guide a missing connection before creating the private workspace. In later ordinary chats, do not repeat it or burden unrelated answers. When asked "How does Second Brain work?", provide the same stack explanation, adapting to what is actually installed and clearly distinguishing configured from optional.

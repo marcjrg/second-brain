@@ -4,6 +4,8 @@ Use the following explanation once, immediately on first installation/invocation
 
 ---
 
+**Welcome to Second Brain!**
+
 **Second Brain turns your AI into a partner for getting things done.**
 
 It goes beyond answering questions. It helps you solve problems, organize what you're working on, make decisions, and build momentum toward the things you actually want to accomplish. Instead of starting from scratch each time, it can pick up where you left off, keep your priorities in view, and help you decide what to do next.
@@ -22,8 +24,10 @@ It goes beyond answering questions. It helps you solve problems, organize what y
 
 **You don't need a special AI assistant to start.** Ordinary ChatGPT or another conversational AI can help you plan, learn, organize knowledge and drive projects when you interact. A ChatGPT Dot or equivalent verified proactive assistant can take this further by responding to events and scheduling follow-ups in the background. Both use the same framework; optional capabilities are configured and tested separately.
 
-Start simple or build a more involved personal management system. It's designed to support your goals, not dictate them. 
+Start simple or build a more involved personal management system. It's designed to support your goals, not dictate them.
+
+**Would you like to install Second Brain?** We can connect GitHub and set up your private workspace, or you can explore how it works first.
 
 ---
 
-After the explanation, offer the standard-chat or proactive track, identify which capabilities are actually available, and obtain approval before setting up services. See [full architecture](ARCHITECTURE.md), [installation](INSTALL.md), [Life Management](modules/life-management/README.md), and [Project Mode integration](modules/life-management/PROJECT_COORDINATION.md).
+After the explanation, offer Install Second Brain / Learn more / Not now. If the user chooses installation, immediately check their actual GitHub connector status and guide any missing connection, then verify and set up their own private workspace with authorization. Follow the [installation sequence](INSTALL.md). Offer the standard-chat or proactive track and obtain approval before setting up additional services. See [full architecture](ARCHITECTURE.md), [installation](INSTALL.md), [Life Management](modules/life-management/README.md), and [Project Mode integration](modules/life-management/PROJECT_COORDINATION.md).

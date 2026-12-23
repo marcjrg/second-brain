@@ -2,13 +2,13 @@
 
 A modular personal operating framework for ordinary AI chats and proactive personal assistants, with a private per-user workspace. Organize knowledge, manage projects, and turn personal priorities into action.
 
-## Install with ChatGPT
+## Try Second Brain
 
-Copy and paste this sentence into a new ChatGPT conversation or your personal Dot:
+Copy and paste this message into a new ChatGPT conversation or your personal Dot:
 
-> Install Second Brain for me using https://github.com/marcjrg/second-brain/blob/main/INSTALL.md
+> Introduce me to Second Brain using https://github.com/marcjrg/second-brain/blob/main/INSTALL.md. Read the public welcome and explain how it works, then ask whether I want to install it. If I choose to install, check whether GitHub is connected, help me connect it if necessary, and set up my own private workspace using the authorized tools. If a connection or action is unavailable, guide me through the missing step. Do not install or change anything until I agree.
 
-The installer verifies your capabilities, guides you through a private workspace, and offers the appropriate setup. You do not need a Dot to get value.
+You will receive the welcome first and choose whether to install or just learn about it. If you choose to install, the assistant checks GitHub access, helps connect it if needed, and guides or performs private workspace setup using the capabilities it actually has. You do not need a Dot to get value.
 
 [How Second Brain works: full stack](ARCHITECTURE.md) · [First-use explanation](WELCOME.md)
 
