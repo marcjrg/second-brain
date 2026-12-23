@@ -1,6 +1,13 @@
 # Second Brain release channel
 
-## Current: 1.4.8 — Early weekly planning commitment (2026-12-22)
+## Current: 1.4.9 — Pre-wake preparation and focused setup (2026-12-22)
+
+- Immediately after weekly review timing, offer quiet daily plan preparation; choose a reasonable time based on wake range and state it, no unnecessary timing question. Native scheduler capability must be verified.
+- Fast-path basic questionnaire into workspace/tools; deeper personalization happens at review/pilot, not before integrations.
+- Detailed Extreme Accountability pilot with event handling, panel-first checks, example response windows, optional break-end alerts and stop rules.
+
+
+## Previous: 1.4.8 — Early weekly planning commitment (2026-12-22)
 
 - Immediately after initiative choice, offer recurring weekly planning conversation with user-selected day/time, linking weekly actions to monthly, quarterly and annual objectives. Schedule via verified native task before optional backend when approved; fold setup progress into that meeting instead of duplicating reminders.
 - Extreme Accountability requires a verified responsive backend for full operation; native scheduled tasks provide interim periodic reviews, not minute-level guaranteed wakes.

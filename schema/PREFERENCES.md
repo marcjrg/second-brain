@@ -22,3 +22,5 @@ The questionnaire may additionally record optional user-approved setup state, ro
 `extreme_accountability` is the opt-in intensive initiative profile (not a communication personality). It requires verified event/scheduling capabilities and explicitly approved active windows, cadence, quiet/break rules, intensity caps, and stop conditions. Without those settings it is a requested preference only; use manual or ordinary assistance until configured. No device-level surveillance is implied.
 
 The short-lived `helicopter` label from release 1.4.6 is a legacy alias for `extreme_accountability`; do not change an installed setting without approval.
+
+Optional `life_management.daily_preparation` may store the approved wake-time/range, chosen local prep time, timezone, silent-delivery setting, routine ID and verification state. Default proposed prep time is about two hours before earliest wake; user may adjust. No actual scheduling is implied by a record.

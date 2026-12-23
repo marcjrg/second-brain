@@ -29,3 +29,5 @@ Both tracks support the same goals, state model and review cadence. No need to r
 - Project management: [combine with Project Mode](PROJECT_COORDINATION.md) to break complex goals into actionable steps, execute authorized work and coordinate priorities, milestones, focus blocks and follow-ups across personal and work projects. Use scoped handoffs and verified progress, not unnecessary polling.
 
 See [operating protocol](OPERATING_PROTOCOL.md) for state and accountability rules. See [full stack](../../ARCHITECTURE.md) for how all components fit together.
+
+For the optional intensive initiative profile, see [Extreme Accountability](EXTREME_ACCOUNTABILITY.md), including the concrete task-state, follow-up, rest and stop sequence.
