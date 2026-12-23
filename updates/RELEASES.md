@@ -1,6 +1,11 @@
 # Second Brain release channel
 
-## Current: 1.4.4 — Welcome with immediate selectable choices (2026-12-22)
+## Current: 1.4.5 — Simpler communication onboarding (2026-12-22)
+
+- Collaborative is the default for new installs. Remove the personality choice from onboarding; alternate communication styles remain available on request or in relevant Project Mode guidance. Existing selections are preserved.
+
+
+## Previous: 1.4.4 — Welcome with immediate selectable choices (2026-12-22)
 
 - The full first welcome ends in actual install/learn/not-now buttons on supported surfaces, with a text fallback where controls are unavailable. No setup until approved.
 

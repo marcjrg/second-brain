@@ -37,3 +37,5 @@ Repository checks do not prove custom instructions were applied or fresh-chat be
 27. Personalization and continuation: immediately after questionnaire offer a native setup reminder with consent and selected schedule; test skip, unsupported scheduler, existing reminder, successful schedule verification, and cancellation or approved conversion when setup completes. Verify native and advanced scheduling limitations are distinguished and no quota workaround or unsupported claims are made.
 
 28. First welcome on interactive-capable client: the full introduction and three actual choices (Install Second Brain, Learn more, Not now) appear together in one message. Test selection and text fallback; selection in a simulation never authorizes real setup.
+
+29. New installation defaults to Collaborative without asking the user to choose a communication personality. Existing explicit preferences are preserved. Alternate styles may be shown when relevant to project work or requested, not forced during installation.

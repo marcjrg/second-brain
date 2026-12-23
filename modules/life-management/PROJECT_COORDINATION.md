@@ -10,6 +10,8 @@ Life Management is the portfolio and time-management layer; Project Mode is the 
 4. **Follow through:** Life Management reads verified progress, offers the next meaningful action, reserves time, asks about blockers or re-scopes rather than letting work stagnate. A proactive assistant may monitor actual active tasks/projects or milestones using supported event/scheduled reads and approved cadence. A normal chat does this at the next interaction; no guarantee of automatic wake.
 5. **Reconcile and close:** Carry back actual results, evidence, blocker, next action and review time. Confirm the project's definition of done and current state before marking complete. Archive expired status controls without destroying commitments. On pause, preserve project state and stop active reminders; resume only on current authorization/context.
 
+When a project benefits from a different approach, offer Collaborative, Concise/Direct or Skeptical as optional communication styles, explaining the practical differences. Default to Collaborative and preserve existing style choices; changing style is not required to enter Project Mode and never authorizes additional actions.
+
 ## Shared private contract
 
 Use existing project records wherever possible; an optional coordination index holds pointers, not copies of project documents.

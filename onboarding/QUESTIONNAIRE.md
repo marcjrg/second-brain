@@ -5,20 +5,19 @@ After the welcome and affirmative installation choice, ask a short guided questi
 ## Round 1 — What should Second Brain do?
 
 1. **Activation:** Always On (quietly available in relevant work) or On Demand (activate explicitly).
-2. **Communication:** collaborative/one-on-one instructor, concise/direct, or skeptical adviser.
-3. **Initiative:** quiet (respond when asked), balanced (suggest/check when useful), or proactive (active follow-through within agreed scope).
-4. **Primary uses:** learning, knowledge, projects, everyday productivity, Life Management; choose all relevant. What are their top two or three objectives?
-5. **Saving:** suggest reusable information and ask before saving it, or only save on request. Establish private workspace and authorized sources.
+2. **Initiative:** quiet (respond when asked), balanced (suggest/check when useful), or proactive (active follow-through within agreed scope).
+3. **Primary uses:** learning, knowledge, projects, everyday productivity, Life Management; choose all relevant. What are their top two or three objectives?
+4. **Saving:** suggest reusable information and ask before saving it, or only save on request. Establish private workspace and authorized sources.
 
-Recommended defaults are Always On, collaborative, balanced, suggest-and-approve. They are suggestions, not inferred consent.
+Collaborative / One-on-One Instructor is the automatic communication default for new installs; do not ask the user to choose a personality during onboarding. Preserve existing explicitly chosen communication styles on reinstall. Recommended choices for the questionnaire are Always On, balanced and suggest-and-approve; these are suggestions, not inferred consent. Concise and Skeptical styles remain discoverable on request or when discussing a project's approach.
 
 ## Round 2 — Life Management / project coordination (if chosen)
 
-6. **Actual responsibilities:** which domains (work, study, household, health, finances, personal admin, social/family, projects) should the assistant help manage? What is urgent, what could wait, and what should be kept out of scope?
-7. **Time and cadence:** time zone, typical availability or variable schedule, quiet periods; daily planning/weekly reviews and optional monthly/quarterly goals. Would a weekly meeting help? Choose day and start time; don't invent an end time if text-based. Do not require fixed rigid routines.
-8. **Task workflow:** conversational checklist or task app/phone widget? Prefer day plan, focus blocks, or flexible next actions? What is an appropriate status/check-in interval during active work? What does done mean and what should be verified?
-9. **Accountability:** gentle, balanced, or more frequent active check-ins; ask before considering high-priority notifications, define escalation delay and maximum repeats, breaks and pause/stop. Default no intrusive monitoring or third-party contact. Establish what it can do autonomously versus what must be approved.
-10. **Tools and data:** regular ChatGPT or Dot (verify, don't infer); which existing services does the user use? Offer Calendar, Tasks/phone widget, Sheets/Apps Script, Slack, Pushover and optional domain connectors in stages, only when useful. Decide how privacy and notifications should work. Manual fallback remains valid.
+5. **Actual responsibilities:** which domains (work, study, household, health, finances, personal admin, social/family, projects) should the assistant help manage? What is urgent, what could wait, and what should be kept out of scope?
+6. **Time and cadence:** time zone, typical availability or variable schedule, quiet periods; daily planning/weekly reviews and optional monthly/quarterly goals. Would a weekly meeting help? Choose day and start time; don't invent an end time if text-based. Do not require fixed rigid routines.
+7. **Task workflow:** conversational checklist or task app/phone widget? Prefer day plan, focus blocks, or flexible next actions? What is an appropriate status/check-in interval during active work? What does done mean and what should be verified?
+8. **Accountability:** gentle, balanced, or more frequent active check-ins; ask before considering high-priority notifications, define escalation delay and maximum repeats, breaks and pause/stop. Default no intrusive monitoring or third-party contact. Establish what it can do autonomously versus what must be approved.
+9. **Tools and data:** regular ChatGPT or Dot (verify, don't infer); which existing services does the user use? Offer Calendar, Tasks/phone widget, Sheets/Apps Script, Slack, Pushover and optional domain connectors in stages, only when useful. Decide how privacy and notifications should work. Manual fallback remains valid.
 
 Summarize the answers and ask them to approve the proposed scope, preference writes and next actions. If someone only wants a basic setup, don't require Round 2 or advanced services.
 
