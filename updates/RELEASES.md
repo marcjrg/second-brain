@@ -1,6 +1,11 @@
 # Second Brain release channel
 
-## Current: 1.4.10 — Integration selection checklist (2026-12-22)
+## Current: 1.4.11 — Assistant-owned operations (2026-12-23)
+
+- Make minimal user effort a core principle: proactively discover and reuse tools, perform authorized setup and maintenance, automate routine data transfers and updates, and verify end-to-end receipts. Request only necessary user decisions or one-time approvals/device actions; resume and finish the work afterward.
+- Apply the principle to first-use welcome, installation, integration checklist, background services and Life Management. Distinguish queued from applied and supported from unavailable, preserve consent and privacy, and never bypass platform safeguards. No private schema migration or service deployment implied.
+
+## Previous: 1.4.10 — Integration selection checklist (2026-12-22)
 
 - Present a selectable recommended integration bundle before setting up tools, with individually customizable choices. Actual multi-select controls where available, per-tool Include/Skip radio buttons otherwise. Explain dependencies; verify permissions and actual connection separately.
 
