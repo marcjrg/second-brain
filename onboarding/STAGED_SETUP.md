@@ -24,7 +24,7 @@ Ask what they want next: continue with native/manual scheduling, or opt into ric
 
 ## Phase 2 — Connect everyday tools (optional)
 
-Start with [Google Calendar and Tasks](../modules/life-management/DOT_INSTALLATION.md#stage-1-calendar-and-task-panel) rather than all services simultaneously. Ask whether they want appointments, focus blocks, weekly review markers and task checkboxes managed. Demonstrate a dedicated list, concise phone widget and one native calendar event. Use readback and remove synthetic artifacts. No invitations or external actions absent clear approval.
+First present the [interactive integration selection checklist](INTEGRATION_CHECKLIST.md) with recommendations and individual opt-in/out before actual connections. Start with [Google Calendar and Tasks](../modules/life-management/DOT_INSTALLATION.md#stage-1-calendar-and-task-panel) rather than all services simultaneously. Ask whether they want appointments, focus blocks, weekly review markers and task checkboxes managed. Demonstrate a dedicated list, concise phone widget and one native calendar event. Use readback and remove synthetic artifacts. No invitations or external actions absent clear approval.
 
 ## Phase 3 — Responsive backend (optional for verified Dot or equivalent)
 

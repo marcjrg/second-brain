@@ -1,6 +1,11 @@
 # Second Brain release channel
 
-## Current: 1.4.9 — Pre-wake preparation and focused setup (2026-12-22)
+## Current: 1.4.10 — Integration selection checklist (2026-12-22)
+
+- Present a selectable recommended integration bundle before setting up tools, with individually customizable choices. Actual multi-select controls where available, per-tool Include/Skip radio buttons otherwise. Explain dependencies; verify permissions and actual connection separately.
+
+
+## Previous: 1.4.9 — Pre-wake preparation and focused setup (2026-12-22)
 
 - Immediately after weekly review timing, offer quiet daily plan preparation; choose a reasonable time based on wake range and state it, no unnecessary timing question. Native scheduler capability must be verified.
 - Fast-path basic questionnaire into workspace/tools; deeper personalization happens at review/pilot, not before integrations.

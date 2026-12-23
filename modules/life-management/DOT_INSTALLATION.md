@@ -6,7 +6,7 @@ Follow after the installer has the person's explicit opt-in and preferred scope.
 
 - Confirm personal Dot and supported tools (profile/connection UI, account and current plan). Where available, connect GitHub and Google Drive/Sheets and Calendar through supported plugins; each account/permission is chosen by the owner. A GitHub URL is not authorization to read/write private data.
 - Complete [questionnaire](../../onboarding/QUESTIONNAIRE.md), offer a native weekly planning meeting immediately after initiative choice, plus quiet pre-wake daily planning based on typical wake time and a setup-only reminder only if needed before advanced integrations, and record the chosen quiet time, priority and review cadence. See [staged setup](../../onboarding/STAGED_SETUP.md).
-- Keep a private installation ledger: stage, capability, verified account/route, test ID, last verification time, limitation, next step. Store secrets in protected service settings, not GitHub, Sheets cell text, chat or public code. No production check-ins until reviewed.
+- Present the [interactive integration checklist](../../onboarding/INTEGRATION_CHECKLIST.md) before beginning connections; only configure opted-in services and explain missing dependencies. Keep a private installation ledger: stage, capability, verified account/route, test ID, last verification time, limitation, next step. Store secrets in protected service settings, not GitHub, Sheets cell text, chat or public code. No production check-ins until reviewed.
 
 ## Stage 1: Calendar and task panel
 

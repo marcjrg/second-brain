@@ -6,6 +6,8 @@ Start with the [personalization questionnaire](../../onboarding/QUESTIONNAIRE.md
 
 ## Choose components and verify scope
 
+Use the [integration checklist](../../onboarding/INTEGRATION_CHECKLIST.md) with functional selectable controls when available; accept individual opt-in/out, not blanket approval of a recommended bundle.
+
 | Component | Role | Recommended fallback |
 |---|---|---|
 | GitHub | Public framework, private preferences, commitments, module/project specs and durable records | Private local or cloud document workspace; clearly label reduced portability |
