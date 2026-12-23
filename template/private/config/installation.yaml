@@ -1,5 +1,5 @@
 schema_version: "1.0"
-framework_version: "1.4.5"
+framework_version: "1.4.6"
 configuration_status: "pending_user_onboarding"
 custom_instructions_status: "not_verified_applied"
 fresh_chat_tests: "not_tested"

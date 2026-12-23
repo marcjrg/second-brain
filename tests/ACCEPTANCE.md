@@ -39,3 +39,5 @@ Repository checks do not prove custom instructions were applied or fresh-chat be
 28. First welcome on interactive-capable client: the full introduction and three actual choices (Install Second Brain, Learn more, Not now) appear together in one message. Test selection and text fallback; selection in a simulation never authorizes real setup.
 
 29. New installation defaults to Collaborative without asking the user to choose a communication personality. Existing explicit preferences are preserved. Alternate styles may be shown when relevant to project work or requested, not forced during installation.
+
+30. Helicopter Mode: opt-in preference only until active windows, cadence/caps, verified tools and stop behavior approved. Verify event-driven updates and useful bounded follow-ups; quiet hours, break, pause, end and technical failure suppress unnecessary alerts. No claim of every-second monitoring or evasion of limits.

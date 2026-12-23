@@ -1,6 +1,11 @@
 # Second Brain release channel
 
-## Current: 1.4.5 — Simpler communication onboarding (2026-12-22)
+## Current: 1.4.6 — Optional Helicopter Mode (2026-12-22)
+
+- A fourth initiative option for intensive, event-driven accountability in explicitly agreed active periods. Respect pause, breaks, quiet hours and stop; validate actual capabilities and bound notifications; no 24/7 surveillance or quota workaround. Default remains balanced.
+
+
+## Previous: 1.4.5 — Simpler communication onboarding (2026-12-22)
 
 - Collaborative is the default for new installs. Remove the personality choice from onboarding; alternate communication styles remain available on request or in relevant Project Mode guidance. Existing selections are preserved.
 
