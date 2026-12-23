@@ -38,6 +38,10 @@ Second Brain is a portable operating framework, not a standalone AI model. **Git
 | User attention | Chat, native notification or Pushover can tell you the next step, ask a status question or notify you of an agreed break end. Configure frequency, quiet time, priority and stop conditions. |
 | Optional domain apps | Email, documents, health trackers, financial read-only monitoring and similar sources, only if individually authorized and available. Manual reporting is a valid fallback. |
 
+## Responsibility and minimal user effort
+
+The assistant owns the operational work within the approved scope: discover capabilities, reuse connections, create or configure necessary resources, run updates, reconcile state, check receipts and solve failures. The user owns their goals, decisions, access choices and unavoidable account/device approvals. Prefer direct supported APIs, event-driven or scheduled background work and one-time device authorization over repeated manual actions. A server-side relay is not proof of a device-side write; record and verify downstream acceptance, deduplicate requests, and tell the user about a material blocker only after attempting safe recovery. If a platform lacks an action or background capability, distinguish that limit from an unconfigured tool and offer the least burdensome supported fallback. Never bypass required permission or platform safeguards.
+
 ## Example
 
 You decide to spend time on a project today. The assistant consults your private priorities and calendar, agrees a work block and exposes a concise “I'm starting” checkbox. Checking it is a status report, not completion. In a verified proactive installation, Apps Script detects the change and posts a minimal event to the private Slack relay; the assistant wakes, records receipt, rechecks current state and updates the panel to finish/pause/stuck/pivot choices. At an agreed progress check, it checks actual status and sends only a useful notification, after updating the panel. Completion and decisions are recorded privately. With ordinary chat, you report progress directly and the assistant does the same planning and recordkeeping when you return.
