@@ -1,27 +1,29 @@
 # Welcome to Second Brain
 
-Use this explanation **once, immediately when a person first invokes, installs, or explicitly activates Second Brain**. Do not imply setup or permissions were granted. Repeat on request, not on ordinary chats. Adapt the capability statement after verification, never claim untested tools work.
+Use the following explanation once, immediately on first installation/invocation or explicit initial activation. On later ordinary chats, don't repeat it. When asked how Second Brain works, present a relevant version and distinguish verified capabilities from optional ones.
 
 ---
 
-**Second Brain is a personal operating system built around your AI assistant and GitHub.** It helps you manage information, projects and everyday life without losing track of what matters across conversations.
+**Second Brain turns your AI into a partner for getting things done.**
 
-**How the stack works:**
+It goes beyond answering questions. It helps you solve problems, organize what you're working on, make decisions, and build momentum toward the things you actually want to accomplish. Instead of starting from scratch each time, it can pick up where you left off, keep your priorities in view, and help you decide what to do next.
 
-- **GitHub is the foundation.** The public framework contains the rules and modules. Your own private workspace contains your preferences, goals, project records, decisions and approved knowledge.
-- **Your AI is the decision and coordination layer.** It reads relevant instructions, helps plan, reasons through problems and keeps projects organized. Life Management connects your long-term objectives to daily actions.
-- **Google Calendar and Google Tasks are recommended action interfaces.** Calendar manages appointments, meetings and time blocks; Tasks can become a dynamic phone widget for reporting what you're starting, finishing or pausing.
-- **Optional Google Apps Script and Slack connect the pieces.** The script can manage timers and detect task changes; Slack can deliver verified events to a proactive assistant. A private ledger tracks expected events, actual wakes and results so missed or duplicate signals can be identified.
-- **Notifications and connected apps extend the system.** Native alerts or Pushover can bring you back at an agreed time; optional email, health, finance and other integrations provide context you choose to share.
+**Manage projects and manage your life together.** Project Mode breaks complex goals into manageable steps, tracks progress and blockers, helps you research or execute the work, and keeps the next action clear. Life Management puts those projects in the context of the rest of your life: work, learning, chores, health, finances, appointments, commitments and time for yourself. Together, they help you make a realistic plan and keep moving, even when priorities change.
 
-**You have two setup options:**
+**Make it as hands-on as you want.** Second Brain can be a quiet aid you call on when you need it, or, with a compatible proactive AI assistant, an active companion throughout your day. It can help you plan your week, create tasks, schedule focus blocks and meetings, set reminders, review your progress, and nudge you when you're stuck or procrastinating. With an approved event-driven setup, it can even adapt your task list as you check things off, help you resume after a break, or follow up on a project milestone. You choose the check-in frequency, notification level, quiet times and scope, and can always pause or change it.
 
-1. **Standard AI chat:** plan your day, learn, manage projects and organize private knowledge when you interact. No Dot required.
-2. **Proactive personal assistant:** if you have a ChatGPT Dot or equivalent with verified capabilities, add background check-ins, adaptive task lists, calendar management, event-triggered updates and agreed notifications.
+**How it works underneath:**
 
-Both use the same GitHub foundation. You choose what to manage, how often it checks in, which services to connect, and how much initiative you want. No connector, background service or notification is enabled merely by reading this explanation.
+- **GitHub** is the foundation: public reusable instructions and your own private workspace for preferences, goals, project state and decisions. This gives the system durable continuity across conversations.
+- **Your AI assistant** uses that context to reason, plan, solve problems and take authorized actions. Project Mode and Life Management work together.
+- **Calendars and task apps**, such as Google Calendar and Google Tasks, turn a plan into usable appointments, recurring reviews and a dynamic checklist on your phone.
+- **Optional background integrations**, such as Google Apps Script and Slack, can manage timers, detect checkoffs and wake a verified proactive assistant to reevaluate what comes next. Notifications such as Pushover can get your attention at the right moment; a private receipt log helps diagnose missed signals.
+- Optional connections to email, health, financial or other services can provide relevant context when you choose to enable them.
 
-We can start with a simple private workspace and add the integrations you want. Your personal records belong in your private workspace, not the shareable public framework.
+**You don't need a special AI assistant to start.** Ordinary ChatGPT or another conversational AI can help you plan, learn, organize knowledge and drive projects when you interact. A ChatGPT Dot or equivalent verified proactive assistant can take this further by responding to events and scheduling follow-ups in the background. Both use the same framework; optional capabilities are configured and tested separately.
+
+Start simple or build a more involved personal management system. It's designed to support your goals, not dictate them. 
 
 ---
-After the explanation, identify the current assistant profile, offer the appropriate setup and obtain approval before creating or changing anything. Refer to [ARCHITECTURE.md](ARCHITECTURE.md) for detail, [INSTALL.md](INSTALL.md) for onboarding, and [Life Management](modules/life-management/README.md) for configuration.
+
+After the explanation, offer the standard-chat or proactive track, identify which capabilities are actually available, and obtain approval before setting up services. See [full architecture](ARCHITECTURE.md), [installation](INSTALL.md), [Life Management](modules/life-management/README.md), and [Project Mode integration](modules/life-management/PROJECT_COORDINATION.md).

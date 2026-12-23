@@ -1,6 +1,13 @@
 # Second Brain release channel
 
-## Current: 1.4.0 — Life Management as a core module (2026-12-22)
+## Current: 1.4.1 — Outcome-led onboarding and project coordination (2026-12-22)
+
+- First welcome emphasizes solving problems, managing projects, staying on track, and choosing quiet assistance or active follow-through; full stack remains explained.
+- Project Mode and Life Management share a coordination loop: project registry, approved milestones/focus blocks, verified results, blockers, reviews, and recovery. No automatic execution or worker launch from a review.
+- Compatible with private schema 1.0; no migration or live service deployment implied.
+
+
+## Previous: 1.4.0 — Life Management as a core module (2026-12-22)
 
 - New first-activation welcome and complete stack explanation centered on public/private GitHub, with separate standard-chat and Dot bootstrap guidance.
 - Two tracks: regular conversational AI for planning and review; ChatGPT Dot or another verified proactive assistant for approved event-triggered workflows.

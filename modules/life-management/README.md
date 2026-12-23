@@ -26,6 +26,6 @@ Both tracks support the same goals, state model and review cadence. No need to r
 - During work: distinguish start, progress, pause, completion, pivot and blockers; adapt dynamically. Avoid requiring unnecessary return to chat.
 - At the end of the day: archive completed work, expire obsolete routine/status controls without marking them complete, preserve real open commitments, prepare tomorrow.
 - Weekly meeting: numbered agenda, project and life area review, upcoming calendar, workload, blockers and decisions. No fixed end if the user prefers a text meeting that concludes by agreement.
-- Project management: coordinate priorities and milestones across personal projects and work projects; use scoped project records, handoffs and verified progress, not continuous unnecessary polling.
+- Project management: [combine with Project Mode](PROJECT_COORDINATION.md) to break complex goals into actionable steps, execute authorized work and coordinate priorities, milestones, focus blocks and follow-ups across personal and work projects. Use scoped handoffs and verified progress, not unnecessary polling.
 
 See [operating protocol](OPERATING_PROTOCOL.md) for state and accountability rules. See [full stack](../../ARCHITECTURE.md) for how all components fit together.

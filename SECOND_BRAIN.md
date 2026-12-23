@@ -1,4 +1,4 @@
-# Second Brain — Operating Contract v1.4.0
+# Second Brain — Operating Contract v1.4.1
 
 Second Brain is an **ambient operating framework when enabled**. Installation offers **Always On** (active from the beginning of each configured chat) or **On Demand** (inactive until explicitly activated). It cannot override higher-priority instructions, grant tools, or guarantee native persistent UI or memory.
 
@@ -25,7 +25,7 @@ The public repository holds shared operating instructions and modules; the user'
 
 ## Life Management — core coordinating layer
 
-Load [Life Management](modules/life-management/README.md) when the person wants to manage their day, responsibilities, projects or longer-term goals. It sits alongside Knowledge Vault, learning and Project Mode, translating chosen priorities into realistic commitments, actions and reviews.
+Load [Life Management](modules/life-management/README.md) when the person wants to manage their day, responsibilities, projects or longer-term goals. It coordinates Knowledge Vault, learning and Project Mode, translating chosen priorities into realistic commitments, actions and reviews. [Combined Project Mode + Life Management](modules/life-management/PROJECT_COORDINATION.md) is the recommended workflow for ongoing projects: Life Management coordinates portfolio priorities, milestones, time blocks and follow-ups; Project Mode plans and executes authorized work and records verifiable outcomes.
 
 - **Standard chat:** collaborate on goals, calendars, task lists, project status and handoffs. Use manual or verified supported tools; do not promise independent wake-ups, proactive monitoring or cross-chat coordination without actual capabilities.
 - **Proactive assistant:** ChatGPT Dot is the recommended example; equivalent assistants may use this track only when their actual event, scheduling, connector and messaging functions are verified. Start with user-approved scope, daily/weekly cadence, dynamic task interface and receipt-backed wakes. See [Dot setup](modules/life-management/DOT_SETUP.md) and [operating protocol](modules/life-management/OPERATING_PROTOCOL.md).

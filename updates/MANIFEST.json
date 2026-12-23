@@ -1,6 +1,6 @@
 {
   "channel": "stable",
-  "latest_version": "1.4.0",
+  "latest_version": "1.4.1",
   "published_date": "2026-12-22",
   "schema_version": "1.0",
   "minimum_supported_schema": "1.0",
@@ -28,7 +28,8 @@
     "github_centered_full_stack_first_activation",
     "standard_chat_and_proactive_assistant_profiles",
     "life_management_event_timer_and_task_integration_contract",
-    "life_management_validation_checklist"
+    "life_management_validation_checklist",
+    "project_mode_life_management_coordination"
   ],
-  "notice": "Life Management is a core module with standard-chat and proactive-assistant tracks. The permanent response launcher is retired. Existing private schema 1.0 remains compatible; review obsolete bootstrap text manually. Integrations require separate user authorization and end-to-end tests."
+  "notice": "Outcome-led first welcome and integrated Project Mode/Life Management coordination contract. Standard chat and verified proactive profiles remain compatible with private schema 1.0; no auto-deployment."
 }
