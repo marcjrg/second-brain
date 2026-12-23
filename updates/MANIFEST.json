@@ -1,7 +1,7 @@
 {
   "channel": "stable",
-  "latest_version": "1.4.10",
-  "published_date": "2026-12-22",
+  "latest_version": "1.4.11",
+  "published_date": "2026-12-23",
   "schema_version": "1.0",
   "minimum_supported_schema": "1.0",
   "release_notes": "https://github.com/marcjrg/second-brain/blob/main/updates/RELEASES.md",
@@ -41,7 +41,8 @@
     "early_pre_wake_daily_preparation",
     "fast_path_tool_onboarding",
     "concrete_extreme_accountability_pilot",
-    "interactive_integration_selection_checklist"
+    "interactive_integration_selection_checklist",
+    "assistant_owned_operations_minimal_user_effort"
   ],
-  "notice": "Staged setup: expanded optional questionnaire, native continuation reminder with opt-in, detailed optional ChatGPT Dot integration and validation runbook. Private schema 1.0 compatible; no automatic services or claims of turnkey installation."
+  "notice": "Assistant-owned setup and routine operations, minimum necessary user involvement, verified end-to-end receipts, safe repair and background delivery when supported. Private schema 1.0 compatible; no automatic services or permissions activated."
 }
