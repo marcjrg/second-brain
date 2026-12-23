@@ -41,3 +41,5 @@ Repository checks do not prove custom instructions were applied or fresh-chat be
 29. New installation defaults to Collaborative without asking the user to choose a communication personality. Existing explicit preferences are preserved. Alternate styles may be shown when relevant to project work or requested, not forced during installation.
 
 30. Extreme Accountability: opt-in preference only until active windows, cadence/caps, verified tools and stop behavior approved. Verify event-driven updates and useful bounded follow-ups; quiet hours, break, pause, end and technical failure suppress unnecessary alerts. No claim of every-second monitoring or evasion of limits.
+
+31. After initiative selection, offer recurring planning meeting before other personalization questions. Explain weekly/monthly/quarterly/annual planning; ask day and time, allow decline, create one approved verified native recurring task even before backend setup or use manual fallback. Review can cover setup; avoid duplicate setup prompts. Explain Extreme Accountability's verified backend dependency without implying quota bypass.

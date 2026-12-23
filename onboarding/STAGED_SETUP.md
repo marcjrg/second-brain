@@ -8,7 +8,7 @@ Present the public welcome and install/learn/not-now choice. After installation 
 
 ## Phase 1 — Install the private foundation and keep momentum
 
-After the questionnaire, immediately offer the user a native setup reminder (if supported). Example:
+During the questionnaire, immediately after the initiative choice, offer an actual recurring weekly planning meeting. Explain its use for reviewing progress and setting weekly priorities aligned to monthly, quarterly and annual objectives. Ask day, start time and timezone. If agreed and the scheduler works, create one native recurring meeting task immediately; this can discuss unfinished setup as well as plans, with a numbered agenda. Do not wait for the advanced backend. If no end time is wanted, use a start marker and close by agreement. If it already covers ongoing setup, no extra native reminder is necessary. Otherwise, after the questionnaire offer an optional setup-only reminder (if supported). Example:
 
 > Would you like a reminder to finish setting up Second Brain? We can check once this Sunday, or make a weekly setup session at a time you choose until we finish. You can also skip it.
 
@@ -20,7 +20,7 @@ Proceed with [installation](../INSTALL.md): verify user's own private GitHub rep
 
 Consult [current ChatGPT scheduled task documentation](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt) and the account's live scheduler before quoting limits. As documented at the time this guide was prepared, ChatGPT's active task quotas depend on the plan (for example, Plus supports five active tasks); hourly recurrence is available on eligible paid plans, while Free is more restricted. Scheduled times can drift and event subscriptions have independent limits and can group events. Do not claim these numbers apply identically to every Dot or assistant; verify availability and actual timing. For Dot behavior consult [Getting started with your dot](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot). Keep native tasks consolidated; never stagger tasks or relay routes to circumvent service limits.
 
-Ask what they want next: continue with native/manual scheduling, or opt into richer Dot integrations for more responsive task changes and timer state. Be clear that Google Apps Script can maintain a private minute-polled queue and detect events, not guarantee the AI will wake in a minute. The assistant's platform still determines which events wake it and how frequently; quotas and delivery delays remain.
+Ask what they want next: continue with native/manual scheduling, or opt into richer Dot integrations for more responsive task changes and timer state. For Extreme Accountability explicitly explain that its frequent event-responsive follow-through needs verified task completion events, timers and a reliable request/receipt backend; native scheduled tasks support weekly/periodic reviews, not that level of responsive monitoring. Be clear that Google Apps Script can maintain a private minute-polled queue and detect events, not guarantee the AI will wake in a minute. The assistant's platform still determines which events wake it and how frequently; quotas and delivery delays remain.
 
 ## Phase 2 — Connect everyday tools (optional)
 

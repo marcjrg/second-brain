@@ -1,6 +1,12 @@
 # Second Brain release channel
 
-## Current: 1.4.7 — Extreme Accountability name (2026-12-22)
+## Current: 1.4.8 — Early weekly planning commitment (2026-12-22)
+
+- Immediately after initiative choice, offer recurring weekly planning conversation with user-selected day/time, linking weekly actions to monthly, quarterly and annual objectives. Schedule via verified native task before optional backend when approved; fold setup progress into that meeting instead of duplicating reminders.
+- Extreme Accountability requires a verified responsive backend for full operation; native scheduled tasks provide interim periodic reviews, not minute-level guaranteed wakes.
+
+
+## Previous: 1.4.7 — Extreme Accountability name (2026-12-22)
 
 - Rename the intensive initiative option to **Extreme Accountability** for clarity. Behavior and safeguards unchanged. Legacy selection remains readable.
 
