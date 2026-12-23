@@ -1,6 +1,11 @@
 # Second Brain release channel
 
-## Current: 1.4.3 — Guided staged onboarding and Dot setup (2026-12-22)
+## Current: 1.4.4 — Welcome with immediate selectable choices (2026-12-22)
+
+- The full first welcome ends in actual install/learn/not-now buttons on supported surfaces, with a text fallback where controls are unavailable. No setup until approved.
+
+
+## Previous: 1.4.3 — Guided staged onboarding and Dot setup (2026-12-22)
 
 - Short foundational and optional Life Management questionnaire, plus opt-in native installation reminder or weekly setup session immediately after personalization.
 - Progressive setup stages from private GitHub and native scheduling to Calendar, Tasks, private Sheets bridge, Apps Script workers/timer ledger, verified Slack wakes and optional Pushover; detailed schemas, operations, verification and fallbacks.

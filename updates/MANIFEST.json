@@ -1,6 +1,6 @@
 {
   "channel": "stable",
-  "latest_version": "1.4.3",
+  "latest_version": "1.4.4",
   "published_date": "2026-12-22",
   "schema_version": "1.0",
   "minimum_supported_schema": "1.0",
@@ -33,7 +33,8 @@
     "shareable_onboarding_invitation_and_connector_recovery",
     "guided_personalization_questionnaire",
     "native_setup_reminder_opt_in",
-    "detailed_chatgpt_dot_installation_runbook"
+    "detailed_chatgpt_dot_installation_runbook",
+    "first_welcome_inline_install_choices"
   ],
   "notice": "Staged setup: expanded optional questionnaire, native continuation reminder with opt-in, detailed optional ChatGPT Dot integration and validation runbook. Private schema 1.0 compatible; no automatic services or claims of turnkey installation."
 }
