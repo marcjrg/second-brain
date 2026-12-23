@@ -40,4 +40,4 @@ Repository checks do not prove custom instructions were applied or fresh-chat be
 
 29. New installation defaults to Collaborative without asking the user to choose a communication personality. Existing explicit preferences are preserved. Alternate styles may be shown when relevant to project work or requested, not forced during installation.
 
-30. Helicopter Mode: opt-in preference only until active windows, cadence/caps, verified tools and stop behavior approved. Verify event-driven updates and useful bounded follow-ups; quiet hours, break, pause, end and technical failure suppress unnecessary alerts. No claim of every-second monitoring or evasion of limits.
+30. Extreme Accountability: opt-in preference only until active windows, cadence/caps, verified tools and stop behavior approved. Verify event-driven updates and useful bounded follow-ups; quiet hours, break, pause, end and technical failure suppress unnecessary alerts. No claim of every-second monitoring or evasion of limits.

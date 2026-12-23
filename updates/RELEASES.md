@@ -1,6 +1,11 @@
 # Second Brain release channel
 
-## Current: 1.4.6 — Optional Helicopter Mode (2026-12-22)
+## Current: 1.4.7 — Extreme Accountability name (2026-12-22)
+
+- Rename the intensive initiative option to **Extreme Accountability** for clarity. Behavior and safeguards unchanged. Legacy selection remains readable.
+
+
+## Previous: 1.4.6 — Optional Helicopter Mode (renamed Extreme Accountability) (2026-12-22)
 
 - A fourth initiative option for intensive, event-driven accountability in explicitly agreed active periods. Respect pause, breaks, quiet hours and stop; validate actual capabilities and bound notifications; no 24/7 surveillance or quota workaround. Default remains balanced.
 

@@ -6,7 +6,7 @@ Required keys and allowed values:
 - `schema_version`: `"1.0"`
 - `activation.mode`: `always_on` or `on_demand`
 - `communication.default_mode`: `collaborative_instructor`, `concise`, `skeptical`
-- `proactivity.level`: `quiet`, `balanced`, `proactive`, `helicopter`
+- `proactivity.level`: `quiet`, `balanced`, `proactive`, `extreme_accountability`
 - `knowledge.saving_policy`: `suggest_and_approve` or `manual_only`
 - `primary_uses`: unique subset of `projects`, `learning`, `knowledge`, `productivity`, `life_management`
 - `interface.preferred_control`: `natural_conversation` (new default); the legacy `compact_second_brain` value remains readable but no footer is generated.
@@ -19,4 +19,6 @@ Optional `life_management` settings are stored in the private workspace: selecte
 
 The questionnaire may additionally record optional user-approved setup state, routine/review time zone, chosen setup-reminder ID and stop condition, project review cadence, notification windows and channel, task widget limit, scope/approval boundaries, and per-stage capability status. These are optional private fields; no unverified service is activated from their existence. See [questionnaire](../onboarding/QUESTIONNAIRE.md).
 
-`helicopter` is the opt-in intensive initiative profile (not a communication personality). It requires verified event/scheduling capabilities and explicitly approved active windows, cadence, quiet/break rules, intensity caps, and stop conditions. Without those settings it is a requested preference only; use manual or ordinary assistance until configured. No device-level surveillance is implied.
+`extreme_accountability` is the opt-in intensive initiative profile (not a communication personality). It requires verified event/scheduling capabilities and explicitly approved active windows, cadence, quiet/break rules, intensity caps, and stop conditions. Without those settings it is a requested preference only; use manual or ordinary assistance until configured. No device-level surveillance is implied.
+
+The short-lived `helicopter` label from release 1.4.6 is a legacy alias for `extreme_accountability`; do not change an installed setting without approval.
