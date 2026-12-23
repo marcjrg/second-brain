@@ -2,6 +2,8 @@
 
 The detailed tool setup here focuses on ChatGPT, particularly personal ChatGPT Dots. Other assistants may use the same framework with equivalent capabilities. The user need not install everything on day one.
 
+**Default throughout:** the assistant completes all safe, authorized installation and repair steps it actually can. Discover existing capabilities, reuse configured resources, group related required approvals without broadening scope, and avoid repeated manual work. Whenever a person must act, give the smallest specific step, then resume, test and record the outcome. Do not confuse fewer user actions with fewer authorization checks.
+
 ## Phase 0 — Welcome and questionnaire
 
 Present the public welcome and install/learn/not-now choice. After installation consent, verify GitHub connection and offer [personalization](QUESTIONNAIRE.md). Keep an explicit checklist of approved/open installation steps, not passwords or secrets. If GitHub setup is pending, the questionnaire can still be completed and native reminders offered.
