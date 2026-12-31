@@ -1,6 +1,11 @@
 # Second Brain release channel
 
-## Current: 1.6.1 — Comprehensive next-action choices (2026-12-31)
+## Current: 1.6.2 — Context-sensitive pause clarification (2026-12-31)
+
+- [State and widget guidance](../modules/life-management/STATE_AND_WIDGET.md#clarify-a-pause-without-withholding-it-162) adds compact pause-reason choices for meals, timed breaks, external obligations, plan discussion, end-of-day and resumption. Honor scoped pause immediately; clarify availability without requiring private details or penalizing silence. Preserve actual machine status and durable obligations.
+- Documentation-only behavioral refinement, no schema change, permission expansion or automatic live deployment.
+
+## Previous: 1.6.1 — Comprehensive next-action choices (2026-12-31)
 
 - [State and widget contract](../modules/life-management/STATE_AND_WIDGET.md#keep-choice-menus-comprehensive-161) clarifies that compact status panels must preserve switch, overall completion/proof, and pause/end options. A running appliance is an independent status, not a reason to restrict the owner to one activity. Proposed choices do not begin work; actual completion reports and evidence remain distinct.
 - Documentation and behavioral acceptance scenarios only; no new code, required migration, schema change, provider permissions or automatic notification changes. Existing versions remain compatible.
