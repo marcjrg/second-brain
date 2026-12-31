@@ -4,6 +4,8 @@ This guide describes an integration pattern, not a preinstalled service or a pro
 
 Start with the [personalization questionnaire](../../onboarding/QUESTIONNAIRE.md) and [native setup reminder](../../onboarding/STAGED_SETUP.md) where supported. For sequential configuration with exact private bridge schemas, task operations, timer, receipt and notification worker behavior, see the [detailed Dot installation runbook](DOT_INSTALLATION.md).
 
+For existing installations, [the 1.5.0 state and widget upgrade](STATE_AND_WIDGET.md) gives the additive schema, single-screen calibration, guarded list-title and note-free API contracts, break timer and actual day-rollover acceptance checks. Install independently in the owner's environment; no copied credentials.
+
 ## Choose components and verify scope
 
 Use the [integration checklist](../../onboarding/INTEGRATION_CHECKLIST.md) with functional selectable controls when available; accept individual opt-in/out, not blanket approval of a recommended bundle.
