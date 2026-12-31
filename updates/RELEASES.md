@@ -1,6 +1,11 @@
 # Second Brain release channel
 
-## Current: 1.6.0 — Silent continuity watchdog and API-only control (2026-12-31)
+## Current: 1.6.1 — Comprehensive next-action choices (2026-12-31)
+
+- [State and widget contract](../modules/life-management/STATE_AND_WIDGET.md#keep-choice-menus-comprehensive-161) clarifies that compact status panels must preserve switch, overall completion/proof, and pause/end options. A running appliance is an independent status, not a reason to restrict the owner to one activity. Proposed choices do not begin work; actual completion reports and evidence remain distinct.
+- Documentation and behavioral acceptance scenarios only; no new code, required migration, schema change, provider permissions or automatic notification changes. Existing versions remain compatible.
+
+## Previous: 1.6.0 — Silent continuity watchdog and API-only control (2026-12-31)
 
 - Optional technical watchdog catches assistant-side gaps: missing daily state, unfinished panel transitions, missing/extra/stale task rows, stale mirror, unprocessed response, missing/late/unreconciled checkpoint. Each material transition records verified dated current panel and one next checkpoint or explicit intentional quiet/awaiting choice. Early daily maintenance remains independent of scoped pauses. Never penalize user or add reminders for software gaps.
 - One five-minute best-effort silent loader (configurable slower cadence), deterministic repair ID and one internal authenticated engine timer per unchanged defect; healthy checks remain quiet. Repair only after actual fresh state/identity/receipt validation; no direct provider messaging or task mutations from the watchdog. Preserve user consent and global stop.
