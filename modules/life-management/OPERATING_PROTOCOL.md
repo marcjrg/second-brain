@@ -1,5 +1,7 @@
 # Life Management operating protocol
 
+**Current stateful operation and widget implementation:** [STATE_AND_WIDGET.md](STATE_AND_WIDGET.md). Its dated session, scoped pause, unconditional maintenance and timer-generation contract takes precedence over old deployment snapshots.
+
 ## Core loop
 
 Observe actual authorized state → reconcile goals, deadlines, calendar and current activity → propose a realistic next action → obtain commitment where required → set appropriate task/status controls and approved check-in → verify progress → adapt or close → record durable outcomes. A wake is a chance to evaluate, not an instruction to notify or act.
@@ -17,27 +19,27 @@ Use actual availability and the user's priorities: confirmed deadlines/obligatio
 ## Daily and review cadence
 
 Offer rather than impose these illustrative choices, all in the user's timezone:
-- Daily plan before the usual start (e.g. approximately two hours before earliest typical wake unless explicit preference), silently where supported unless user requests a briefing. Agree wake range early in onboarding and choose prep time without an additional timing question. At start confirm actual availability.
+- Daily plan before the usual start (e.g. approximately two hours before earliest typical wake unless explicit preference), silently where supported unless user requests a briefing. Agree wake range early in onboarding. At each approved daily preparation, reconcile dated state, archive every prior-day temporary control, cancel stale unclaimed alerts and draft the current plan regardless of scoped pause. A scoped pause suppresses relevant prompts, not silent maintenance; explicit global stop is honored. Reconcile on first later real wake if rollover missed. At start confirm actual readiness and availability without requiring yesterday’s return checkbox.
 - Active focus block: agreed 15–45 minute interval or revised ETA; more frequent checks only for user-requested live accountability.
-- Break: agree or reasonably propose an end, preserve real rest. Offer optional normal/high notification at break end; respect extension, stop and schedule changes.
+- Break: in an approved timed-accountability profile immediately set the configured provisional return deadline (recommend 10 minutes from report), then show duration choices. Explicit total duration replaces the provisional timer; no selection does not make it indefinite. Distinguish report from actual earlier onset. Honor extension, resume, stop and availability. If direct high-priority break-end alerts were chosen, send one directly after verifying current panel, no ordinary precursor.
 - Projects: check on milestone due dates or daily/weekly if active; avoid constant notifications for blocked or inactive projects.
 - Weekly review: offer early at onboarding after initiative choice; agree day/time and native scheduled task if supported, then an agenda based on weekly, monthly, quarterly and annual objectives, events, recent progress and blockers. Use it to advance unfinished setup too if useful. Plan next week, resolve stale items, adjust recurrence and discuss alerts/technical misses. Optional monthly/quarterly/yearly review and goal calibration.
 - End-of-day: record actual progress, preserve unfinished obligations and replan; do not infer completion or reconstruct missed habits.
 
-Quiet time, family obligations, illness, work and other constraints override ordinary schedules. Pause or stop immediately on request, while preserving records and real obligations. Manual profile can conduct the identical review when user returns; only promise a reminder if verified.
+Quiet time, family obligations, illness, work and other constraints override relevant prompts and active work. Pause or stop immediately on request; same-day overrides expire at next local midnight unless the owner explicitly chooses longer; scopes and actual cross-date obligations are respected. Silent authorized housekeeping continues under scoped pause, not under an explicit global stop. Preserve records and real obligations. Manual profile can conduct the identical review when user returns; only promise a reminder if verified.
 
 ## Task panel
 
 Recommend a dedicated Google Tasks list, optionally displayed using its phone home-screen widget. Use this as a **dynamic status interface**, not a huge backlog. User configures preferred maximum visible rows (e.g. six to eight) and character length. Example:
 ```
-Ready? Pick an action below
+List title: What are you starting?
 I'm starting the kitchen
 I'm starting laundry
 I'm starting my study block
 I need a break
 I'm done for today
 ```
-On actual start replace unused choices with current step done, still working, stuck/switch, break, end; distinguish start from completed work. Keep notes short and meaning explicit; a top FYI row acknowledges message only. Include only relevant machine or substep states. A checkbox can report progress, begin a task, answer a question or report completion, according to explicit semantics. Archive checked rows and remove obsolete rows after verified persistence; never mark an unused alternative as done. Confirm evidence only at the agreed level (self-report, objective record, or optional photo when appropriate). Don't demand intrusive proof or equate unanswered prompts with failure.
+On actual start replace unused choices with current step done, still working, stuck/switch, break, end; distinguish start from completed work. Prefer short standalone task labels without visible notes. Store private routing and exact unique creation receipt separately. Use the list title as current question only after native pinned-ID rename + completion relay and actual widget are verified; fallback top FYI row acknowledges message only. Calibrate title, row length and visible row cap with one screenshot. Include only relevant machine or substep states. A checkbox can report progress, begin a task, answer a question or report completion, according to explicit semantics. Archive checked rows and remove obsolete rows after verified persistence; never mark an unused alternative as done. Confirm evidence only at the agreed level (self-report, objective record, or optional photo when appropriate). Don't demand intrusive proof or equate unanswered prompts with failure.
 
 ## Notifications and accountability
 
