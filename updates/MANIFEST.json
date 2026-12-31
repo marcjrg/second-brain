@@ -1,6 +1,6 @@
 {
   "channel": "stable",
-  "latest_version": "1.5.0",
+  "latest_version": "1.6.0",
   "published_date": "2026-12-31",
   "schema_version": "1.0",
   "minimum_supported_schema": "1.0",
@@ -52,7 +52,12 @@
     "guarded_list_title_api",
     "note_free_tasks_private_receipt_routing",
     "state_widget_reference_tests",
-    "versioned_peer_upgrade_contract"
+    "versioned_peer_upgrade_contract",
+    "continuity_state_transition_contract",
+    "silent_technical_watchdog",
+    "deduplicated_internal_repair_signals",
+    "api_watchdog_control_and_health_receipts",
+    "portable_continuity_reference_and_tests"
   ],
-  "notice": "Compatible stateful daily management, scoped pause expiry, unconditional silent maintenance, provisional timed breaks, calibrated widget & guarded title/note-free routing. Optional additive private ledger; core private schema 1.0 unchanged. Reference code and 28 dry tests, independently verify real integrations; no automatic permissions, services or contact."
+  "notice": "Optional silent continuity watchdog with private typed API controls, verified current next step/checkpoint, deterministic repair signals, portable Apps Script adapter and 36 dry checks; private schema 1.0 compatible. Independent owner approval and real installation verification required; no automatic access or user alerts."
 }
