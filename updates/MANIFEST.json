@@ -1,7 +1,7 @@
 {
   "channel": "stable",
-  "latest_version": "1.4.11",
-  "published_date": "2026-12-23",
+  "latest_version": "1.5.0",
+  "published_date": "2026-12-31",
   "schema_version": "1.0",
   "minimum_supported_schema": "1.0",
   "release_notes": "https://github.com/marcjrg/second-brain/blob/main/updates/RELEASES.md",
@@ -42,7 +42,17 @@
     "fast_path_tool_onboarding",
     "concrete_extreme_accountability_pilot",
     "interactive_integration_selection_checklist",
-    "assistant_owned_operations_minimal_user_effort"
+    "assistant_owned_operations_minimal_user_effort",
+    "scoped_expiring_availability_overrides",
+    "unconditional_daily_rollover_and_repair",
+    "structured_operating_state_ledger",
+    "one_checkpoint_or_intentional_quiet",
+    "opt_in_adaptive_reliability_and_break_default",
+    "single_screenshot_widget_calibration",
+    "guarded_list_title_api",
+    "note_free_tasks_private_receipt_routing",
+    "state_widget_reference_tests",
+    "versioned_peer_upgrade_contract"
   ],
-  "notice": "Assistant-owned setup and routine operations, minimum necessary user involvement, verified end-to-end receipts, safe repair and background delivery when supported. Private schema 1.0 compatible; no automatic services or permissions activated."
+  "notice": "Compatible stateful daily management, scoped pause expiry, unconditional silent maintenance, provisional timed breaks, calibrated widget & guarded title/note-free routing. Optional additive private ledger; core private schema 1.0 unchanged. Reference code and 28 dry tests, independently verify real integrations; no automatic permissions, services or contact."
 }
