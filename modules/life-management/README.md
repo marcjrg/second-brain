@@ -2,6 +2,8 @@
 
 Life Management helps a person turn intentions into action without turning their life into a rigid checklist. The user owns decisions; the assistant helps reconcile priorities, schedule and capacity, organize projects, make next actions clear, and recover when plans change.
 
+**New in 1.5.0:** [Stateful daily operation and calibrated widget](STATE_AND_WIDGET.md) covers date-bound pauses, silent daily cleanup, 10-minute provisional breaks (opt-in), pinned-list title editing, note-free routing, one screenshot calibration, reference code, tests and adoption steps.
+
 ## Choose your setup
 
 | Profile | What it does | What it requires |
