@@ -6,6 +6,8 @@ Follow after the installer has the person's explicit opt-in and preferred scope.
 
 **1.5.0 upgrades:** use [Stateful daily operation and calibrated task widget](STATE_AND_WIDGET.md) for the additive Operating State ledger, one-screenshot calibration, typed list rename/note-free relay, default break and day-boundary verification. This applies to both new and existing verified installs.
 
+**1.6.0 optional continuity watchdog:** [silent repair runbook](CONTINUITY_WATCHDOG.md), pure tests, portable Apps Script adapter and typed API control layer. Independently verify existing live integration; build in owner’s approved environment, do not copy credentials, do not activate new user reminders. Source installation and basic trigger setup are separate from routine API-only operation.
+
 ## Stage 0: Preflight and native setup reminder
 
 - Confirm personal Dot and supported tools (profile/connection UI, account and current plan). Where available, connect GitHub and Google Drive/Sheets and Calendar through supported plugins; each account/permission is chosen by the owner. A GitHub URL is not authorization to read/write private data.
