@@ -1,6 +1,6 @@
 {
   "channel": "stable",
-  "latest_version": "1.6.1",
+  "latest_version": "1.6.2",
   "published_date": "2026-12-31",
   "schema_version": "1.0",
   "minimum_supported_schema": "1.0",
@@ -58,7 +58,8 @@
     "deduplicated_internal_repair_signals",
     "api_watchdog_control_and_health_receipts",
     "portable_continuity_reference_and_tests",
-    "comprehensive_switch_completion_and_pause_paths"
+    "comprehensive_switch_completion_and_pause_paths",
+    "context_sensitive_pause_reason_choices"
   ],
-  "notice": "Compatible documentation clarification: retain switch, overall done/proof, pause/end and appropriate independent status choices within the calibrated cap. Existing optional continuity watchdog, private schema and integration controls unchanged; owner opt-in remains required."
+  "notice": "Documentation clarification: honor scoped pause, offer contextual reason and availability choices with no required disclosure or penalty, preserve switch, proof and pause paths. Optional watchdog and compatible private schema unchanged."
 }
