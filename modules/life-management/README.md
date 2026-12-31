@@ -4,6 +4,8 @@ Life Management helps a person turn intentions into action without turning their
 
 **New in 1.5.0:** [Stateful daily operation and calibrated widget](STATE_AND_WIDGET.md) covers date-bound pauses, silent daily cleanup, 10-minute provisional breaks (opt-in), pinned-list title editing, note-free routing, one screenshot calibration, reference code, tests and adoption steps.
 
+**New in 1.6.0:** [silent continuity watchdog](CONTINUITY_WATCHDOG.md) checks actual state/panel/checkpoints, internal defect repair and API-only routine operation; independent opt-in, no new user alerts.
+
 ## Choose your setup
 
 | Profile | What it does | What it requires |
