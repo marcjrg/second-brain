@@ -25,3 +25,15 @@ Activate only tested features with explicit standing permission; keep manual alt
 
 19. Staged onboarding: verify chosen setup reminder created only after opt-in, no advanced services required, next date/time and stop condition visible. If unavailable, manual fallback remains useful. On setup completion, verify stop or explicit conversion, no duplicate recurring review.
 20. Verify the complete [runbook](DOT_INSTALLATION.md) only for chosen stages; distinguish conceptual/public documentation, generated code, manually configured setup, and live end-to-end results. Do not label private production source or exact deployment verified when not inspected.
+
+
+## 1.5.0 state and widget regression checks (additional)
+
+21. One calibration screenshot: title ruler, first row ruler, numbered later rows overflowing; determine actual title capacity, task-label capacity, full visible rows, date clipping; remove exact inert test items. Do not copy another user's measurements.
+22. Verify GET_LIST / guarded RENAME_LIST pinned ID and new title; reject foreign ID/stale title; confirm actual widget display and both worker/relay remain operative. Fallback FYI if unavailable.
+23. Create one note-free synthetic control with unique durable DONE private relay; actual checkoff routes correct ID/time+generation under renamed list. Verify backup dedup if available; no visible description. Clear only known generated notes; ambiguous/user-authored notes preserved. No score/alert from test.
+24. Prior-day errand with no return checkoff expires next local midnight; prior-day return/FYI/wake/break/unused rows archived then removed, regardless of pause. Explicit multi-day or indefinite pause remains scoped, global stop honored; authorized silent early daily planning executes regardless of scoped pause. Real future and durable obligations retained; current readiness never inherited. Late old signal recorded without restarting.
+25. Missing rollover marker repairs on later legitimate wake; verify repeat/idempotence, actual calendar/plan, archiving before deletion and no stale unclaimed alerts. Test real local date boundary and DST equivalents. Dry tests do not prove live rollover.
+26. Unselected reported break immediately gets configured provisional 10-min/default timer; explicit duration replaces same-anchor default; exact end updates panel before agreed direct high (if opted in), resume/pause suppresses, explicit extension yields one new timer. No duplicate/retroactive alerts; full approved grace after acceptance. Explicitly acknowledged unannounced break and missed response count at most one lapse when optional score enabled.
+27. Actual agreed work always has verified current next-state choices and one next check or explicit intentional quiet. New room/activity is not started by unselected button. Timing/transport failures do not imply personal nonresponse. Validate after completion and switching.
+28. Run pure [reference regression suite](reference/state-policy.test.mjs) (28 checks); production deployment still requires actual owner-specific disarmed test plus live receipts. See [state and widget](STATE_AND_WIDGET.md) for migration and rollback.
