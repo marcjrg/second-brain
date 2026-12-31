@@ -107,3 +107,8 @@ Do not copy sample functions into a running worker without adapting lock/claim e
 ## 8. Keep the public release useful
 
 Public releases contain reusable policy, schemas, reference code, setup/migration steps, tests, known limitations and versioned change log. Private deployments contain actual accounts, keys, URLs/IDs, live states, owner preferences, receipts and screenshots. Share release link/version with peer assistants rather than private state or copied credentials; each owner independently approves upgrades and calibration. Do not claim a peer adopted the release solely because they received it.
+
+
+## 1.6.0 extension
+
+The [silent continuity watchdog](CONTINUITY_WATCHDOG.md) makes these invariants inspectable at runtime through additive private state, health and typed API control records. Install separately with owner approval and real checks; no user alerts from a watchdog fault. Before a current return deadline, explicit *additional* minutes extend from that deadline; after end, from actual extension selection or explicit requested time. This avoids shortening an ongoing break.
