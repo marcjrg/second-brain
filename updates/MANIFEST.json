@@ -1,6 +1,6 @@
 {
   "channel": "stable",
-  "latest_version": "1.6.0",
+  "latest_version": "1.6.1",
   "published_date": "2026-12-31",
   "schema_version": "1.0",
   "minimum_supported_schema": "1.0",
@@ -57,7 +57,8 @@
     "silent_technical_watchdog",
     "deduplicated_internal_repair_signals",
     "api_watchdog_control_and_health_receipts",
-    "portable_continuity_reference_and_tests"
+    "portable_continuity_reference_and_tests",
+    "comprehensive_switch_completion_and_pause_paths"
   ],
-  "notice": "Optional silent continuity watchdog with private typed API controls, verified current next step/checkpoint, deterministic repair signals, portable Apps Script adapter and 36 dry checks; private schema 1.0 compatible. Independent owner approval and real installation verification required; no automatic access or user alerts."
+  "notice": "Compatible documentation clarification: retain switch, overall done/proof, pause/end and appropriate independent status choices within the calibrated cap. Existing optional continuity watchdog, private schema and integration controls unchanged; owner opt-in remains required."
 }
