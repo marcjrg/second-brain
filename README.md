@@ -27,6 +27,7 @@ Start with the [personalization questionnaire](onboarding/QUESTIONNAIRE.md) and 
 - [Operating protocol](modules/life-management/OPERATING_PROTOCOL.md): goals, planning, task states, accountability, project handoffs, recovery and review.
 - [Dot setup guide](modules/life-management/DOT_SETUP.md): Google Calendar, Google Tasks (including the phone widget), Google Apps Script, Slack, optional Pushover, receipts, and configuration options.
 - [Detailed Dot installation runbook](modules/life-management/DOT_INSTALLATION.md): sequentially configure and test the bridge, task mutations, event relay, timers, receipts and notification outbox.
+- [Stateful daily operation and calibrated widget (1.5.0)](modules/life-management/STATE_AND_WIDGET.md): day reset, scoped pauses, default break, note-free API, one-screen calibration and reusable reference tests.
 - [Validation checklist](modules/life-management/ACCEPTANCE.md): test capabilities before relying on them.
 
 ## Everyday use
