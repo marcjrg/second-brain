@@ -4,6 +4,8 @@ Follow after the installer has the person's explicit opt-in and preferred scope.
 
 **Hands-off by design:** perform the supported setup steps directly after scope/consent, detect already configured resources, use minimal required permissions, and put recurring operations in verified background workers. Do not ask the user to run the script, refresh the ledger, copy data or manually synchronize on each transaction when a supported automatic route exists. For necessary owner-only sign-in, consent, or phone permission, provide one specific instruction and resume the remaining setup yourself. Test producer-to-destination acknowledgements, not only API acceptance. This applies equally to optional domain integrations. For example, approved nutrition entries may use a secure paired device companion with one-time background sync enablement and an encrypted, deduplicated request/receipt protocol. Exact timing depends on the device; no claim of instant delivery or turnkey health integration.
 
+**1.5.0 upgrades:** use [Stateful daily operation and calibrated task widget](STATE_AND_WIDGET.md) for the additive Operating State ledger, one-screenshot calibration, typed list rename/note-free relay, default break and day-boundary verification. This applies to both new and existing verified installs.
+
 ## Stage 0: Preflight and native setup reminder
 
 - Confirm personal Dot and supported tools (profile/connection UI, account and current plan). Where available, connect GitHub and Google Drive/Sheets and Calendar through supported plugins; each account/permission is chosen by the owner. A GitHub URL is not authorization to read/write private data.
@@ -32,6 +34,7 @@ Create a private Google Sheet owned by the user (no sharing beyond necessary acc
 | Notification Outbox | notification_id, requested_utc, expires_utc, title, message, priority, state, attempt_utc, result, processed_utc |
 | Task Completion Archive | completion_key, task_id, title, due_date, checked_off_utc, kind, verification, archived_utc |
 | Daily Plans | local_date, prepared_utc, source_signal, availability, priorities, proposed_actions, open_questions, status |
+| Operating State (additive; see state contract) | event_id, event_type, local_date, scope, effective_utc, expires_utc, target_id, source_ref, recorded_utc, detail |
 
 Set Bridge health TESTING initially. Choose a dedicated list ID from an actual Tasks list API response. Keep the bridge read/write scope limited to that list. Other domains can use separate approved tables. Private Google Sheet access should never become anyone-with-link.
 
@@ -42,7 +45,9 @@ Set Bridge health TESTING initially. Choose a dedicated list ID from an actual T
 3. Implement named workers (one project may contain several scripts): `processTaskRequests`, `refreshTaskMirrorAndDetectCompletions`, `tickTimerEngine`, `processNotifications`, `auditWakeReceipts`. Run harmless dry tests manually, approve requested permissions, then add one approximate minute time-driven dispatcher (or separately justified trigger schedule within quotas). Install idempotently: list existing triggers first; do not duplicate on rerun. Use LockService to serialize claims, safe bounded batches, pagination and retry/backoff consistent with quota. Write heartbeat and state; mark READY only after verified readback.
 4. **Request processing**: claim unique pending request under lock, verify exact allowed action/list/item and expected title/state. Return DONE with actual ID and result, or HOLD/ERROR for uncertain/failure; never repeat a claimed/uncertain mutation blindly. Refresh mirror from actual Tasks list. Example request rows (placeholder IDs and actual timestamp provided by caller):
    - LIST_TASKS: fresh request ID, action LIST_TASKS, blank task fields, PENDING.
-   - CREATE_TASK: title, optional due date, notes JSON containing `notes` and explicit `completion_relay` (only the designated non-sensitive completion message leaves the task context).
+   - GET_LIST / RENAME_LIST: exact pinned list ID in task_id, title-only change with expected exact title and conditional version/readback; verified relay accepts renamed same ID.
+   - CREATE_TASK: title, optional due date, JSON containing private `notes` and explicit `completion_relay`; actual native task is note-free. Retain the unique DONE receipt mapping actual task ID to private metadata. Only approved minimal non-sensitive relay fields leave private context.
+   - GET_TASK_NOTE_STATUS / CLEAR_TASK_NOTES: exact current ID/title/update version; clear only verified generated notes after private routing replacement; preserve arbitrary owner notes. See [state and widget bridge](STATE_AND_WIDGET.md).
    - RENAME_TASK: exact item ID, new title, notes JSON `{"expected_title":"old title"}`.
    - MOVE_TASK: exact item ID/current title, `{"after_task_id":""}` for first, or previous verified item's ID. Use the Tasks native move API on eligible top-level open tasks.
    - DELETE_TASK: exact item ID and expected title. Archive completion or superseded status first when part of routine cleanup; verify deletion readback.
