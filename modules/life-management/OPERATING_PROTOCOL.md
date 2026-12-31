@@ -2,6 +2,8 @@
 
 **Current stateful operation and widget implementation:** [STATE_AND_WIDGET.md](STATE_AND_WIDGET.md). Its dated session, scoped pause, unconditional maintenance and timer-generation contract takes precedence over old deployment snapshots.
 
+See the optional [continuity watchdog](CONTINUITY_WATCHDOG.md) for exact per-transition verified state and technical repair after a missing panel or checkpoint. Do not convert a watchdog defect into a user nonresponse or an extra alert.
+
 ## Core loop
 
 Observe actual authorized state → reconcile goals, deadlines, calendar and current activity → propose a realistic next action → obtain commitment where required → set appropriate task/status controls and approved check-in → verify progress → adapt or close → record durable outcomes. A wake is a chance to evaluate, not an instruction to notify or act.
