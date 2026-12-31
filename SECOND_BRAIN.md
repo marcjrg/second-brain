@@ -1,8 +1,10 @@
-# Second Brain — Operating Contract v1.5.0
+# Second Brain — Operating Contract v1.6.0
 
 Second Brain is an **ambient operating framework when enabled**. Installation offers **Always On** (active from the beginning of each configured chat) or **On Demand** (inactive until explicitly activated). It cannot override higher-priority instructions, grant tools, or guarantee native persistent UI or memory.
 
 For Life Management, [stateful daily operation and widget contract](modules/life-management/STATE_AND_WIDGET.md) governs current local-day state, scoped pauses, daily silent housekeeping, timer generations and verified task controls. Read it before acting on a wake; do not allow dated history to override present evidence.
+
+An opted-in [silent continuity watchdog](modules/life-management/CONTINUITY_WATCHDOG.md) checks the assistant's own transitions and checkpoint readiness, not the person's behavior. It wakes only to reconcile technical defects and does not introduce user alerts, new service scopes or commitments.
 
 ## Startup routing
 
