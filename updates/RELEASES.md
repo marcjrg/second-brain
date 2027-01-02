@@ -1,6 +1,12 @@
 # Second Brain release channel
 
-## Current: 1.6.2 — Context-sensitive pause clarification (2026-12-31)
+## Current: 1.6.3 — Task relevance and bottleneck review (2027-01-01)
+
+- [State and widget guidance](../modules/life-management/STATE_AND_WIDGET.md#validate-relevance-and-dependencies-before-every-task-update-163) requires a semantic relevance check on every wake, task update, timer, and repair before mutation or notification. Ask only whether an unknown answer would change a feasible next action; honor dependencies, actual reported state, explicit timer requests, clear labels, pause/stop rights and meaningful exceptions. Avoid redundant or premature controls; never fill a widget simply because space exists.
+- Overlapping laundry example: track the actual governing machine; when the dryer gates transfer, omit separate washer-start/finish polling, controls and timers unless an independent reason exists. Reassess when the bottleneck changes. Broader application: known facts, prerequisite sequencing, clear distinct state labels, scope and no meaningless prompts or score penalties.
+- [Five behavioral acceptance scenarios](../modules/life-management/ACCEPTANCE.md#163-semantic-task-relevance-review); documentation-only compatible patch, no executable code/schema/permission changes or automatic provider deployment. Existing reference suites unchanged, not rerun as part of this documentation patch.
+
+## Previous: 1.6.2 — Context-sensitive pause clarification (2026-12-31)
 
 - [State and widget guidance](../modules/life-management/STATE_AND_WIDGET.md#clarify-a-pause-without-withholding-it-162) adds compact pause-reason choices for meals, timed breaks, external obligations, plan discussion, end-of-day and resumption. Honor scoped pause immediately; clarify availability without requiring private details or penalizing silence. Preserve actual machine status and durable obligations.
 - Documentation-only behavioral refinement, no schema change, permission expansion or automatic live deployment.
